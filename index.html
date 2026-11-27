@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Abhishek Manish Thakkar — BCA Student, Full Stack Developer & Data Analyst skilled in React, Node.js, Python, Django, SQL, and Power BI.">
+  <title>Abhishek Thakkar | Full Stack Developer &amp; Data Analyst</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#home" class="logo-container">
+        <img src="images/Abhishek.jpg" alt="Abhishek Thakkar portrait">
+        <div class="logo-text">
+          <span class="logo">Abhishek Thakkar</span>
+          <span class="logo-sub">Full Stack &amp; Data</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-cta-item">
+          <a href="images/Abhishek.pdf" class="nav-cta" target="_blank" rel="noopener noreferrer">Resume</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-badge">
+            <span class="pulse-dot"></span>
+            Open to Internships and Jobs &amp; Developer Roles
+          </div>
+          <h1>
+            Building modern web apps &amp;
+            <span class="highlight">data-driven solutions.</span>
+          </h1>
+          <p class="hero-role">
+            I'm <strong>Abhishek Manish Thakkar</strong> — <span class="typing" aria-live="polite"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-desc">
+            BCA (Data Science) student at KES Shroff College (Mumbai University) focused on full-stack web development with React, Node.js, and Django alongside Data Analytics using Python,SQL and Power BI.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              View My Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="images/Abhishek.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">9+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">Full Stack</span>
+              <span class="stat-label">React · Node · Django</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">BCA</span>
+              <span class="stat-label">2024 – 2027</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="profile-glow" aria-hidden="true"></div>
+            <div class="profile-frame">
+              <img src="images/Abhishek.jpg" alt="Abhishek Manish Thakkar">
+            </div>
+            <div class="profile-meta">
+              <div>
+                <h3>Abhishek Thakkar</h3>
+                <p>Mumbai, India</p>
+              </div>
+              <div class="profile-socials">
+                <a href="https://github.com/Abhishek-18-abhi" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/abhishek-thakkar-24b199212" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="floating-stack">
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>Django</span>
+              <span>PostgreSQL</span>
+              <span>Power BI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Education & Experience -->
+    <section id="about" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">Background</span>
+        <h2>About, Education &amp; Vision</h2>
+        <p>Combining software engineering fundamentals with clean UI design and practical data analysis.</p>
+      </div>
+
+      <div class="about-bento">
+        <article class="glass-card about-main reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <h3>About Me</h3>
+          <p>
+            I am pursuing a Bachelor of Computer Applications (BCA) at KES Shroff College, Mumbai University, with a strong foundation in programming, database management, full-stack web development, and data analytics.
+          </p>
+          <p>
+            I enjoy turning real-world problems into responsive, accessible web applications using React, Node.js, Express, and Django, while also extracting actionable insights from data with SQL and Power BI.
+          </p>
+        </article>
+
+        <article class="glass-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <h3>Education</h3>
+          <ul class="timeline-list">
+            <li>
+              <div class="timeline-top">
+                <strong>Bachelor of Computer Applications (BCA)</strong>
+                <span class="year-pill">2024 – 2027</span>
+              </div>
+              <span>KES Shroff College · Mumbai University (Pursuing)</span>
+            </li>
+            <li>
+              <div class="timeline-top">
+                <strong>HSC (12th)</strong>
+                <span class="year-pill">2022 – 2024</span>
+              </div>
+              <span>KES Junior College · Maharashtra State Board</span>
+            </li>
+            <li>
+              <div class="timeline-top">
+                <strong>SSC (10th)</strong>
+                <span class="year-pill">2011 – 2022</span>
+              </div>
+              <span>St. Mary High School · Maharashtra State Board</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="glass-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          </div>
+          <h3>Experience &amp; Focus</h3>
+          <ul class="bullet-list">
+            <li>Built full-stack web and e-commerce projects with authentication, CRUD workflows, and database integration.</li>
+            <li>Deployed and maintained live websites on Vercel and InfinityFree with responsive UI/UX refinements.</li>
+            <li>Designed interactive Power BI dashboards for E-Commerce Sales, HR Analytics, and Student Performance.</li>
+          </ul>
+        </article>
+
+        <article class="glass-card vision-card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          </div>
+          <h3>Future Vision</h3>
+          <p>
+            I aspire to blend strong technical engineering with an entrepreneurial mindset — building scalable, user-centric digital products that solve real-world problems while continuously growing as a full-stack developer.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">Tech Stack</span>
+        <h2>Languages, Frameworks &amp; Tools</h2>
+        <p>Technologies verified across my academic coursework, analytics dashboards, and deployed projects.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="glass-card skill-group reveal">
+          <h3>Frontend &amp; Web</h3>
+          <div class="chip-wrap">
+            <span class="tech-chip">HTML5</span>
+            <span class="tech-chip">CSS3</span>
+            <span class="tech-chip">JavaScript</span>
+            <span class="tech-chip">React.js</span>
+            <span class="tech-chip">React Router</span>
+            <span class="tech-chip">Vite</span>
+            <span class="tech-chip">AngularJS</span>
+            <span class="tech-chip">WordPress</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-group reveal">
+          <h3>Backend &amp; APIs</h3>
+          <div class="chip-wrap">
+            <span class="tech-chip">Node.js</span>
+            <span class="tech-chip">Express.js</span>
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Django</span>
+            <span class="tech-chip">PHP</span>
+            <span class="tech-chip">ASP.NET</span>
+            <span class="tech-chip">JWT Auth</span>
+            <span class="tech-chip">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-group reveal">
+          <h3>Databases &amp; Cloud</h3>
+          <div class="chip-wrap">
+            <span class="tech-chip">MongoDB</span>
+            <span class="tech-chip">Mongoose</span>
+            <span class="tech-chip">PostgreSQL</span>
+            <span class="tech-chip">Supabase</span>
+            <span class="tech-chip">MySQL</span>
+            <span class="tech-chip">SQL Server</span>
+            <span class="tech-chip">Vercel</span>
+          </div>
+        </div>
+
+        <div class="glass-card skill-group reveal">
+          <h3>Languages &amp; Data Analytics</h3>
+          <div class="chip-wrap">
+            <span class="tech-chip">C</span>
+            <span class="tech-chip">C++</span>
+            <span class="tech-chip">C#</span>
+            <span class="tech-chip">Core &amp; Adv. Java</span>
+            <span class="tech-chip">Power BI</span>
+            <span class="tech-chip">DAX &amp; Power Query</span>
+            <span class="tech-chip">R Language</span>
+            <span class="tech-chip">Excel</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">Selected Work</span>
+        <h2>Featured Projects</h2>
+        <p>Each project below lists the verified languages, frameworks, and databases checked from its live build and repository.</p>
+      </div>
+
+      <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-btn active" type="button" data-filter="all">All Projects</button>
+        <button class="filter-btn" type="button" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" type="button" data-filter="frontend">Frontend &amp; Web</button>
+        <button class="filter-btn" type="button" data-filter="analytics">Data Analytics</button>
+      </div>
+
+      <div class="project-grid">
+        <!-- 1. MentorConnect (Alumni Mentor Project) -->
+        <article class="project-card glass-card reveal" data-category="fullstack">
+          <div class="project-media">
+            <img src="images/mentor.png" alt="MentorConnect Alumni Mentorship Platform preview" loading="lazy">
+            <span class="project-badge">Full Stack</span>
+          </div>
+          <div class="project-body">
+            <h3>MentorConnect — Alumni Mentor Platform</h3>
+            <p>
+              Explainable alumni-student mentorship marketplace with deterministic match scoring, mentor capacity guards, session scheduling, milestone tracking, and Swagger API docs.
+            </p>
+            <div class="project-tech">
+              <span>React 19</span>
+              <span>JavaScript</span>
+              <span>CSS3</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MongoDB</span>
+              <span>JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://alumni-mentor-project.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live Demo</a>
+              <a href="https://github.com/Abhishek-18-abhi/Alumni-Mentor-Project" target="_blank" rel="noopener noreferrer" class="btn-card ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. ElectroHub (Cloud Computing Project) -->
+        <article class="project-card glass-card reveal" data-category="fullstack">
+          <div class="project-media">
+            <img src="images/cloud.png" alt="ElectroHub Electronics Store preview" loading="lazy">
+            <span class="project-badge">Full Stack</span>
+          </div>
+          <div class="project-body">
+            <h3>ElectroHub — Electronics Store</h3>
+            <p>
+              Full-stack electronics e-commerce store with 6 product categories, cart &amp; stock controls, WhatsApp ordering, bill generation, and Supabase Auth with PostgreSQL storage.
+            </p>
+            <div class="project-tech">
+              <span>React 19</span>
+              <span>JavaScript</span>
+              <span>CSS3</span>
+              <span>Axios</span>
+              <span>Swiper</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>Supabase</span>
+              <span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://cloud-computing-project-mu.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live Demo</a>
+              <a href="https://github.com/Abhishek-18-abhi/Cloud_Computing-Project" target="_blank" rel="noopener noreferrer" class="btn-card ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Mobile-Store (Python & Django E-Commerce) -->
+        <article class="project-card glass-card reveal" data-category="fullstack">
+          <div class="project-media">
+            <img src="images/python.png" alt="Mobile-Store Smartphone Shop preview" loading="lazy">
+            <span class="project-badge">Python · Django</span>
+          </div>
+          <div class="project-body">
+            <h3>Mobile-Store — Django E-Commerce</h3>
+            <p>
+              Full-stack smartphone shop featuring 35+ phones across top brands, search &amp; brand filters, cart &amp; checkout, user accounts, and order tracking backed by DRF and Supabase PostgreSQL.
+            </p>
+            <div class="project-tech">
+              <span>Python</span>
+              <span>Django</span>
+              <span>DRF &amp; JWT</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Supabase PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://mobilestore-lovat.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live Demo</a>
+              <a href="https://github.com/Abhishek-18-abhi/Mobile-Store" target="_blank" rel="noopener noreferrer" class="btn-card ghost">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. KES College Website -->
+        <article class="project-card glass-card reveal" data-category="frontend">
+          <div class="project-media">
+            <img src="images/kes.png" alt="KES College Website preview" loading="lazy">
+            <span class="project-badge">Frontend</span>
+          </div>
+          <div class="project-body">
+            <h3>KES College Website</h3>
+            <p>
+              Multi-section college showcase featuring a campus hero banner, navigation menu, course highlights, blog &amp; about pages, and responsive layout built from scratch.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://kescollege.kesug.com" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Raj Computer Academy Website -->
+        <article class="project-card glass-card reveal" data-category="frontend">
+          <div class="project-media">
+            <img src="images/raj.png" alt="Raj Computer Academy Website preview" loading="lazy">
+            <span class="project-badge">Web + DB</span>
+          </div>
+          <div class="project-body">
+            <h3>Raj Computer Academy Website</h3>
+            <p>
+              IT training institute website with Home, About, Course, Contact, Gallery, and Login pages structured for student course discovery and MySQL database integration.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://rajcomputer.infinityfree.me/" target="_blank" rel="noopener noreferrer" class="btn-card primary">Live Demo</a>
+              <a href="https://rajcomputersacademy.com/centre/dahisar-(east)" target="_blank" rel="noopener noreferrer" class="btn-card ghost">Inspiration</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Personal Portfolio -->
+        <article class="project-card glass-card reveal" data-category="frontend">
+          <div class="project-media">
+            <img src="images/portfolio.png" alt="Personal Developer Portfolio preview" loading="lazy">
+            <span class="project-badge">Portfolio</span>
+          </div>
+          <div class="project-body">
+            <h3>Developer Portfolio</h3>
+            <p>
+              Personal portfolio website featuring glassmorphic UI design, interactive project category filtering, smooth typing animations, and an integrated Web3Forms contact workflow.
+            </p>
+            <div class="project-tech">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Web3Forms API</span>
+            </div>
+            <div class="project-links">
+              <a href="#home" class="btn-card primary">You Are Here</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. E-Commerce Sales Dashboard (Power BI) -->
+        <article class="project-card glass-card reveal" data-category="analytics">
+          <div class="project-media">
+            <img src="images/ecommerce-bi.png" alt="E-Commerce Sales Power BI Dashboard preview" loading="lazy">
+            <span class="project-badge">Power BI</span>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce Sales Dashboard</h3>
+            <p>
+              Interactive Power BI sales dashboard analyzing 500 orders (58M sales, 21M profit) across Indian cities, product categories, and payment modes with map and funnel visuals.
+            </p>
+            <div class="project-tech">
+              <span>Power BI</span>
+              <span>Power Query</span>
+              <span>DAX</span>
+              <span>Data Visualization</span>
+              <span>CSV</span>
+            </div>
+            <div class="project-links">
+              <a href="reports/Ecommerce_Sales_Dashboard.pdf" target="_blank" rel="noopener noreferrer" class="btn-card primary">View Analysis (PDF)</a>
+              <a href="powerbi/Ecommerce_Sales.pbix" download="Ecommerce_Sales.pbix" class="btn-card ghost">Download .pbix</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. HR Project (from HR_Project.zip) -->
+        <article class="project-card glass-card reveal" data-category="analytics">
+          <div class="project-media project-media-bi">
+            <div class="bi-preview" aria-label="HR Project Power BI summary metrics">
+              <div class="bi-preview-head">
+                <span class="bi-title">HR_Dashboard.pbix</span>
+                <span class="bi-pages">2 Pages · 6 Depts</span>
+              </div>
+              <div class="bi-kpi-grid">
+                <div class="bi-kpi"><strong>207</strong><span>Active Headcount</span></div>
+                <div class="bi-kpi"><strong>33.4%</strong><span>Attrition (104)</span></div>
+                <div class="bi-kpi"><strong>$69K</strong><span>Avg Salary</span></div>
+                <div class="bi-kpi"><strong>4.11</strong><span>Avg Engagement</span></div>
+              </div>
+            </div>
+            <span class="project-badge">Power BI</span>
+          </div>
+          <div class="project-body">
+            <h3>HR Project — Workforce &amp; Attrition</h3>
+            <p>
+              2-page Power BI HR report analyzing 311 employee records across 6 departments, recruitment sources, absences, and termination reasons with Power Query ETL data cleaning.
+            </p>
+            <div class="project-tech">
+              <span>Power BI</span>
+              <span>Power Query</span>
+              <span>DAX</span>
+              <span>Data Cleaning</span>
+              <span>CSV</span>
+            </div>
+            <div class="project-links">
+              <a href="reports/HR_Analytics_Data_Cleaning_Documentation.pdf" target="_blank" rel="noopener noreferrer" class="btn-card primary">View PDF Docs</a>
+              <a href="powerbi/HR_Dashboard.pbix" download="HR_Dashboard.pbix" class="btn-card ghost">Download .pbix</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. Student Performance (from Student_Performance.zip) -->
+        <article class="project-card glass-card reveal" data-category="analytics">
+          <div class="project-media project-media-bi">
+            <div class="bi-preview" aria-label="Student Performance Power BI summary metrics">
+              <div class="bi-preview-head">
+                <span class="bi-title">Student_Performance.pbix</span>
+                <span class="bi-pages">2 Pages · Star Schema</span>
+              </div>
+              <div class="bi-kpi-grid">
+                <div class="bi-kpi"><strong>1,000</strong><span>Student Records</span></div>
+                <div class="bi-kpi"><strong>3,000</strong><span>Subject Marks</span></div>
+                <div class="bi-kpi"><strong>67.77</strong><span>Average Marks</span></div>
+                <div class="bi-kpi"><strong>100</strong><span>Top Score</span></div>
+              </div>
+            </div>
+            <span class="project-badge">Power BI</span>
+          </div>
+          <div class="project-body">
+            <h3>Student Performance — Power BI Model</h3>
+            <p>
+              2-page Power BI analytics dashboard modeling 1,000 students and 3,000 subject scores (67.77 avg, 100 top score) using a star schema (DimStudent, DimSubject, FactMarks) and Power Query ETL.
+            </p>
+            <div class="project-tech">
+              <span>Power BI</span>
+              <span>Power Query</span>
+              <span>Star Schema</span>
+              <span>DAX</span>
+              <span>CSV</span>
+            </div>
+            <div class="project-links">
+              <a href="reports/Student_Performance_Data_Cleaning_Documentation.pdf" target="_blank" rel="noopener noreferrer" class="btn-card primary">View PDF Docs</a>
+              <a href="powerbi/Student_Performance.pbix" download="Student_Performance.pbix" class="btn-card ghost">Download .pbix</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="section-header reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let’s Connect &amp; Turn Ideas Into Reality</h2>
+        <p>Looking for an intern or junior developer? Send a message or reach out directly.</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="glass-card contact-aside reveal">
+          <h3>Direct Channels</h3>
+          <p>Feel free to connect for internship opportunities, freelance web projects, or collaboration.</p>
+
+          <div class="contact-channels">
+            <a href="mailto:abhishekthakkar018@gmail.com" class="channel-card">
+              <span class="channel-icon">✉</span>
+              <div>
+                <strong>Email</strong>
+                <span>abhishekthakkar018@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/8655414524" target="_blank" rel="noopener noreferrer" class="channel-card">
+              <span class="channel-icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+91 86554 14524</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/abhishek-thakkar-24b199212" target="_blank" rel="noopener noreferrer" class="channel-card">
+              <span class="channel-icon">in</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>abhishek-thakkar-24b199212</span>
+              </div>
+            </a>
+            <a href="https://github.com/Abhishek-18-abhi" target="_blank" rel="noopener noreferrer" class="channel-card">
+              <span class="channel-icon">&lt;/&gt;</span>
+              <div>
+                <strong>GitHub</strong>
+                <span>Abhishek-18-abhi</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="glass-card contact-form reveal" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="50d24f4b-2570-4474-9a47-227421aba313">
+          <div class="form-row">
+            <label for="name">Your Name</label>
+            <input id="name" type="text" name="name" placeholder="Enter your name" required>
+          </div>
+          <div class="form-row-split">
+            <div class="form-row">
+              <label for="phone">Mobile Number</label>
+              <input id="phone" type="tel" name="phone" placeholder="Enter your mobile number" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email Address</label>
+              <input id="email" type="email" name="email" placeholder="Enter your email" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Abhishek Manish Thakkar. All rights reserved.</p>
+    <a href="#home" class="back-to-top" aria-label="Back to top">Back to top &uarr;</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
