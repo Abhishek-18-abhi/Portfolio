@@ -109,23 +109,36 @@ filterButtons.forEach((btn) => {
   });
 });
 
-// Scroll reveal observer
+// Scroll reveal observer (guarantees elements above or inside viewport reveal immediately)
 const revealItems = document.querySelectorAll(".reveal");
+
+function revealVisibleInViewport() {
+  const vh = window.innerHeight || document.documentElement.clientHeight;
+  revealItems.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top <= vh - 20) {
+      el.classList.add("visible");
+    }
+  });
+}
 
 if ("IntersectionObserver" in window) {
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
-        if (entry.isIntersecting) {
+        if (entry.isIntersecting || entry.boundingClientRect.top <= window.innerHeight) {
           entry.target.classList.add("visible");
           observer.unobserve(entry.target);
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.02, rootMargin: "0px 0px -20px 0px" }
   );
 
   revealItems.forEach((el) => observer.observe(el));
+  window.addEventListener("scroll", revealVisibleInViewport, { passive: true });
+  window.addEventListener("hashchange", revealVisibleInViewport);
+  revealVisibleInViewport();
 } else {
   revealItems.forEach((el) => el.classList.add("visible"));
 }
